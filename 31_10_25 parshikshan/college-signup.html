@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>College Sign Up — Prashikshan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="fade-in">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand"><span class="logo-pill">P</span> Prashikshan</div>
+        <nav class="nav"><a href="index.html">Home</a></nav>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="container auth-page">
+      <div class="auth-card card lift">
+        <h2>College Sign Up</h2>
+        <form id="collegeSignupForm" onsubmit="return false;">
+          <input
+            type="text"
+            id="signupName"
+            placeholder="College Name"
+            required
+          />
+          <input
+            type="email"
+            id="signupEmail"
+            placeholder="College Email"
+            required
+          />
+          <input
+            type="password"
+            id="signupPass"
+            placeholder="Password"
+            required
+          />
+          <input
+            type="password"
+            id="signupPass2"
+            placeholder="Confirm Password"
+            required
+          />
+          <button class="btn btn-primary full" id="collegeSignupBtn">
+            Sign Up
+          </button>
+        </form>
+        <p class="muted small">
+          Already have an account? <a href="college-login.html">Login</a>
+        </p>
+      </div>
+    </main>
+
+    <!-- ID Verification Modal -->
+    <div id="idModal" class="id-modal" aria-hidden="true">
+      <div class="id-modal-content">
+        <button class="id-modal-close" id="idModalClose">&times;</button>
+        <h3>Verify ID Card</h3>
+        <p class="muted">
+          Position your college ID card in front of the camera and press
+          <b>Capture</b>.
+        </p>
+
+        <video id="idVideo" autoplay playsinline></video>
+        <canvas id="idCanvas" style="display: none"></canvas>
+
+        <div class="id-actions">
+          <button class="btn btn-ghost" id="startCameraBtn">
+            Start Camera
+          </button>
+          <button class="btn btn-primary" id="captureBtn">Capture</button>
+          <button
+            class="btn btn-ghost"
+            id="retryCaptureBtn"
+            style="display: none"
+          >
+            Retry
+          </button>
+        </div>
+
+        <div id="ocrResult" style="margin-top: 12px"></div>
+        <div id="verifyStatus" style="margin-top: 12px; font-weight: 700"></div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-row">© Team 403 — Prashikshan</div>
+    </footer>
+
+    <!-- Load OCR & App Scripts -->
+    <!-- 1️⃣ Load Tesseract.js (for ID card OCR verification) -->
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@v2.1.5/dist/tesseract.min.js"></script>
+
+    <!-- 2️⃣ Load main app script -->
+    <script src="script.js"></script>
+  </body>
+</html>

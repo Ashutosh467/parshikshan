@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>College Login — Prashikshan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="fade-in">
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand"><span class="logo-pill">P</span> Prashikshan</div>
+        <nav class="nav"><a href="index.html">Home</a></nav>
+      </div>
+    </header>
+    <main class="container auth-page">
+      <div class="auth-card card lift">
+        <h2>College Login</h2>
+        <form id="collegeLoginForm" onsubmit="return false;">
+          <input
+            type="email"
+            id="uEmail"
+            placeholder="College Email"
+            required
+          />
+          <input type="password" id="uPass" placeholder="Password" required />
+          <button class="btn btn-primary full" id="collegeLoginBtn">
+            Login
+          </button>
+        </form>
+        <p class="muted small">
+          New college? <a href="college-signup.html">Sign Up</a>
+        </p>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-row">© Team 403</div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
